@@ -13,3 +13,12 @@ Welcome to the Starship-Tutor wiki!
 1. Semantic Specification - HTML 5
 1. UX Specification and Implementation - JavaScript
 1. UI Specification and Implementation - CSS
+
+## University Computer Science
+
+1. Core Java
+1. Sorting and Searching 
+1. Data Structures
+1. Object Oriented Design and Implementation 
+1. Java GUI Program Examples
+1. Test Prep
