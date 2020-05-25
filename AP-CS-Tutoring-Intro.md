@@ -5,9 +5,8 @@
 
 ## Core Java
 
+## Sorting and Searching
 
-## AP Sorting and Searching
-
-## AP Console Program Examples
+## Console Program Examples
 
 ## AP CS Test Prep
