@@ -9,7 +9,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 1. Console Program Examples
 1. Test Prep
 
-## Front End Coder  ( [Repository](https://github.com/crubble/starshipTutorFrontEndCoder/wiki )
+## Front End Coder  ( [Repository](https://github.com/crubble/starshipTutorFrontEndCoder/wiki ) )
 
 1. Web Front End Design and Coding
 1. Semantic Specification - HTML 5
