@@ -3,7 +3,7 @@
 ## AP CS Tutoring Intro
 
 
-## Core Java
+## Java Language
 
 ## Sorting and Searching
 
