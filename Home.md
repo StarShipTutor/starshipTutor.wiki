@@ -4,7 +4,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 
 ## AP CS Tutoring  ( [Repository](https://github.com/crubble/StarshipTutorAPCS/wiki) )
 
-1. [AP CS Tutoring Intro]()
+1. [AP CS Tutoring Intro](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Tutoring-Intro)
 1. Core Java
 1. Sorting and Searching
 1. Console Program Examples
@@ -12,6 +12,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 
 ## Front End Coder  ( [Repository](https://github.com/crubble/starshipTutorFrontEndCoder/wiki ) )
 
+1. [Front End Coder Intro](https://github.com/crubble/StarshipTutor/wiki/Front-End-Coder-Intro)
 1. Web Front End Design and Coding
 1. Semantic Specification - HTML 5
 1. UX Specification and Implementation - JavaScript
@@ -20,6 +21,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 
 ## University Computer Science  ( [Repository](https://github.com/crubble/StarshipTutorUniversityCS/wiki) )
 
+1. [University Computer Science Intro](https://github.com/crubble/StarshipTutor/wiki/University-Computer-Science-Intro)
 1. Core Java
 1. Sorting and Searching 
 1. Data Structures
