@@ -1,6 +1,6 @@
 ## Starship Tutor Training and Support
 
-This Wiki outline the services and training approach provided by Starship Tutor to help you plan and execute your path to success as a student and programmer.
+This Wiki outlines the services and training approach provided by Starship Tutor to help you plan and execute your path to success as a student and programmer.
 
 ## AP CS Tutoring
 
