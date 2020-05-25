@@ -22,7 +22,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 ## University Computer Science  ( [Repository](https://github.com/crubble/StarshipTutorUniversityCS/wiki) )
 
 1. [University Computer Science Intro](https://github.com/crubble/StarshipTutor/wiki/University-Computer-Science-Intro)
-1. Core Java
+1. Java Language
 1. Sorting and Searching 
 1. Data Structures
 1. Object Oriented Design and Implementation 
