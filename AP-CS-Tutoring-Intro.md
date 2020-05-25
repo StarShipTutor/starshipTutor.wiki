@@ -1,13 +1,13 @@
 ## AP CS Tutoring  ( [Repository](https://github.com/crubble/StarshipTutorAPCS/wiki) )
 
-##AP CS Tutoring Intro
+## AP CS Tutoring Intro
 
 
-##Core Java
+## Core Java
 
 
-##AP Sorting and Searching
+## AP Sorting and Searching
 
-##AP Console Program Examples
+## AP Console Program Examples
 
-##AP CS Test Prep
+## AP CS Test Prep
