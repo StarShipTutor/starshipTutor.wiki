@@ -1,6 +1,6 @@
 ### AP CS Data Structures
 
-The data structures required for AP CS are : 
+The data structures required for AP CS exam are : 
 
 * [Array](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Array)
 * [String](https://github.com/crubble/StarshipTutor-AP-CS/wiki/String)
