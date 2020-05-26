@@ -6,7 +6,7 @@ The data structures required for AP CS exam are :
 * [String](https://github.com/crubble/StarshipTutor-AP-CS/wiki/String)
 * [List](https://github.com/crubble/StarshipTutor-AP-CS/wiki/List)
 
-Advanced data structures you may come across are : 
+Some advanced data structures you may come across are : 
 
 * [Stack](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Stack)
 * [Queue](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Queue)
