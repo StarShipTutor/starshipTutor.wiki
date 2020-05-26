@@ -13,3 +13,5 @@ Some advanced data structures you may come across are :
 * [Linked Lists](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Linked-Lists)
 * [Map](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Map)
 * [Set](https://github.com/crubble/StarshipTutor-AP-CS/wiki/Set)
+
+( Links point to the relevant sections of the [Starship Tutor AP CS Wiki](https://github.com/crubble/StarshipTutorAPCS/wiki) )
