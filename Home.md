@@ -5,8 +5,8 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 ## AP CS Tutoring  ( [Repository](https://github.com/crubble/StarshipTutorAPCS/wiki) )
 
 1. [AP CS Tutoring Intro](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Tutoring-Intro)
-1. [Java Language](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Java Language)
-1. Sorting and Searching](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Sorting and Searching)
+1. [Java Language](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Java-Language)
+1. Sorting and Searching](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Sorting-and-Searching)
 1. [Console Program Examples](https://github.com/crubble/StarshipTutor/wiki/Console-Program-Examples)
 1. [AP CS Test Prep](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Test-Prep)
 
