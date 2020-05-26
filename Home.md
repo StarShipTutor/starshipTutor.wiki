@@ -15,7 +15,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 1. [Front End Coder Intro](https://github.com/crubble/StarshipTutor/wiki/Front-End-Coder-Intro)
 1. Web Front End Design and Coding
 1. Semantic Specification - HTML 5
-1. UX Specification and Implementation - JavaScript
+1. UX Specification and Implementation - JavaScript ( Python Fall 2020 )
 1. UI Specification and Implementation - CSS
 1. Test / Certification Prep
 
