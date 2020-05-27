@@ -18,7 +18,7 @@ This Wiki outlines the services and training approach provided by Starship Tutor
 1. Semantic Specification - HTML 5
 1. UX Specification and Implementation - JavaScript ( Python Fall 2020 )
 1. UI Specification and Implementation - CSS
-1. Test / Certification Prep
+1. Test / Certification / Interview Prep
 
 ## University Computer Science  ( [Repository](https://github.com/crubble/StarshipTutorUniversityCS/wiki) )
 
