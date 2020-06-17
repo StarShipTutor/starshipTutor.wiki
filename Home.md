@@ -2,6 +2,8 @@
 
 This Wiki outlines the services and training approach provided by Starship Tutor to help you plan and execute your path to success as a student and programmer.
 
+About [The Starship Tutor]()
+
 ## AP CS Tutoring  ( [Repository](https://github.com/crubble/StarshipTutorAPCS/wiki) )
 
 1. [AP CS Tutoring Intro](https://github.com/crubble/StarshipTutor/wiki/AP-CS-Tutoring-Intro)
