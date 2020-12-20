@@ -1,8 +1,8 @@
 ## Starship Tutor Training and Support
 
-This is the redirect page for : **starshipMissions.co** & **lunarInitiatves.com**
+This is the redirect page for :  **starshipTutor.com**
 
-( see also **starshipTutor.com** )
+( see also **starshipMissions.co** & **lunarInitiatves.com**)
 
 This Wiki outlines the services and training approach provided by Starship Tutor to help you plan and execute your path to success as a student and programmer.
 
