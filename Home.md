@@ -19,16 +19,16 @@ About [The Starship Tutor]()
 
 ## Front End Coder  ( [Repository](https://github.com/crubble/starshipTutorFrontEndCoder/wiki ) )
 
-1. [Front End Coder Intro](https://github.com/crubble/StarshipTutor/wiki/Front-End-Coder-Intro) ( **Available July 2020** )
+1. [Front End Coder Intro](https://github.com/crubble/StarshipTutor/wiki/Front-End-Coder-Intro)
 1. Web Front End Design and Coding
 1. Semantic Specification - HTML 5
-1. UX Specification and Implementation - JavaScript ( Python Fall 2020 )
+1. UX Specification and Implementation - JavaScript
 1. UI Specification and Implementation - CSS
 1. Test / Certification / Interview Prep
 
 ## University Computer Science  ( [Repository](https://github.com/crubble/StarshipTutorUniversityCS/wiki) )
 
-1. [University Computer Science Intro](https://github.com/crubble/StarshipTutor/wiki/University-Computer-Science-Intro) ( **Available August 2020** )
+1. [University Computer Science Intro](https://github.com/crubble/StarshipTutor/wiki/University-Computer-Science-Intro)
 1. Java Language
 1. Sorting and Searching 
 1. Data Structures
